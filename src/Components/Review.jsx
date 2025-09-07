@@ -12,7 +12,7 @@ function Review() {
 
   // Fetch reviews from backend 
   useEffect(() => {
-    fetch("http://localhost:3001/reviews")
+    fetch("https://foodsappbackend.onrender.com/reviews")
       .then((res) => res.json())
       .then((data) => setReviews(data))
       .catch((err) => console.error("Error fetching reviews:", err));

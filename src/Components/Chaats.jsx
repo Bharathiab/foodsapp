@@ -11,7 +11,7 @@ function Chaats({ addToCart,addToLike}) {
     setLoading(true);
     setError(false);
     try {
-      const res = await fetch("http://localhost:3001/items3");
+      const res = await fetch("https://foodsappbackend.onrender.com/items3");
       if (!res.ok) throw new Error("Failed to fetch data");
       const data = await res.json();
       setItemsData(data);
